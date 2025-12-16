@@ -1,0 +1,45 @@
+.btn {
+  padding: 0.7 rem 1.4 rem;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: backgground-color 0.3s ease, color 0.3s ease;
+}
+
+.btn:display {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Variantes de botones */
+
+.btn-primary {
+  background-color: #48e;
+  color: #ffffff;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #48e9;
+}
+
+.btn-secondary {
+  background-color: #eee;
+  color: #333;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: rgba(238, 119, 68, 0.635);
+  color: white;
+}
+
+.btn-danger {
+  background-color: #4de04881;
+  color: #ffffff;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background-color: #4de048;
+  color: #000;
+}

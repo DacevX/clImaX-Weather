@@ -1,0 +1,47 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependecias
+node_modules/
+dist
+dist-ssr
+*.local
+# Sistemas de entorno (Archivos de entorno)
+.env
+.env.test
+.env.production
+.env.local
+.env.*.local
+
+
+# Build
+build/
+dist/
+out/  
+.next/
+.nuxt/
+.cache/
+.tmp/
+
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.code-workspace
+# Mac system files
+Thumbs.db
+Desktop.ini
+
